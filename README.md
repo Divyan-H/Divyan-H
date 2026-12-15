@@ -2,7 +2,7 @@
 
 <h1 align="center">Hi 👋, I'm Divyan</h1>
 <h3 align="center">A developer from India</h3>
-<p>An aspiring developer embarking on a coding journey. Eager to learn and grow, I'm exploring various programming languages, frameworks, and tools. With a curious and determined mindset, I'm ready to tackle challenges, collaborate with fellow developers, and dive into the world of software development. Let's code together!</p>
+<p>Freelance Web & AI Developer. I build websites, AI chatbots and automation for small businesses. I'm ready to tackle challenges, collaborate with fellow developers, and dive into the world of development. Let's code together!</p>
 
 <img align="right" alt="coding" width="400" src="https://media1.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif?cid=ecf05e47fjk7wt757zr0r52gehcfgaozks4dngkodxtr0osm&ep=v1_gifs_search&rid=giphy.gif&ct=g">
 
